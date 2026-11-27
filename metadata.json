@@ -1,0 +1,8 @@
+{
+  "name": "ASTEROID SOVEREIGN: THE DEEP CORE",
+  "description": "Enes Öztürk — Anatolia-7 Asteroid Üssü. Sıfır yerçekimi uzay mühendisliği ve derin çekirdek aksiyon oyunu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
